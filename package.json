@@ -1,0 +1,17 @@
+{
+  "name": "webcodecplayer",
+  "version": "1.0.0",
+  "description": "WebCodec Player",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 3857",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^7.3.1"
+  }
+}
